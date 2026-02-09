@@ -1,0 +1,21 @@
+.env
+docker-compose.yml
+
+venv/
+rag_frontend/
+__pycache__/
+.pytest_cache/
+node_modules/
+tests/
+# ignore Pycharm/IntelliJ configuration files
+.idea
+
+#ignore generated logs
+logs/*
+
+sample.pdf
+sample.docx
+sample.htm
+sample.txt
+
+readme.md
